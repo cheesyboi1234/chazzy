@@ -3,39 +3,27 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cookie Clicker</title>
+    <title>Chazzy</title>
     <style>
         body {
-            font-family: Arial, sans-serif;
-            text-align: center;
-            background-color: #f8f8f8;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #f0f0f0;
         }
-        #cookie {
-            width: 200px;
-            height: 200px;
-            background-image: url('https://example.com/cookie.png'); /* Replace with an actual cookie image */
-            background-size: contain;
-            cursor: pointer;
-        }
-        #score {
-            font-size: 2em;
-            margin-top: 20px;
+        .cookie {
+            width: 100px;
+            height: 100px;
         }
     </style>
 </head>
 <body>
-    <h1>Cookie Clicker Game</h1>
-    <div id="cookie"></div>
-    <div id="score">Score: 0</div>
-    <script>
-        let score = 0;
-        const cookie = document.getElementById('cookie');
-        const scoreDisplay = document.getElementById('score');
-
-        cookie.onclick = function() {
-            score++;
-            scoreDisplay.innerText = 'Score: ' + score;
-        };
-    </script>
+    <svg class="cookie" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="50" cy="50" r="40" fill="tan" stroke="saddlebrown" stroke-width="5" />
+        <circle cx="35" cy="40" r="5" fill="saddlebrown" />
+        <circle cx="65" cy="60" r="7" fill="saddlebrown" />
+    </svg>
 </body>
 </html>
